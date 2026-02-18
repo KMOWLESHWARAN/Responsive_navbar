@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #333;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 28px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+        .nav-links {
+            position: absolute;
+            top:60px;
+            right:0;
+            background: #333;
+            width: 200px;
+            flex-direction: column;
+            display: none;
+        }
+
+        .nav-links li {
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .menu-toggle {
+            display: block;
+        }
+
+        .nav-links.active {
+            display: flex;
+        }
+        }
+    </style>
+
+</head>
+<body>
+<nav class="navbar">
+  <div class="logo">MyLogo</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" id="menuToggle">
+    ☰
+  </div>
+</nav>
+
+    <script src="./script.js"></script>
+</body>
+</html>
